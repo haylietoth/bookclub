@@ -5,7 +5,13 @@
       "title":"Eileen", 
       "author":"Ottessa Moshfegh", 
       "image":"eileen.jpg",
-      "meeting": "nov 21, 2026"
+      "meeting": "November 21st, 2026"
+    },
+    {
+      "title":"The Calamity Club", 
+      "author":"Kathryn Stockett", 
+      "image":"calamityClub.jpg",
+      "meeting": "January 9th, 2027"
     }
   ]
 }

@@ -2,11 +2,6 @@
 {
   "books": [
     {
-      "title":"The Calamity Club", 
-      "author":"Kathryn Stockett", 
-      "image":"calamityClub.jpg"
-    }, 
-    {
       "title":"Daddy Issues: A Memoir", 
       "author":"Sofia Franklyn", 
       "image":"daddyIssues.jpg"
