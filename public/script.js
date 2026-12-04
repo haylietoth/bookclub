@@ -46,13 +46,13 @@ $(document).ready(function(){
     // put json data into archive
   $.getJSON("/documents/archive.json")
   .done(function (data) {
-    shuffle(data.books);
-    $.each(data.books, function (_, book) {
+    $.each(data.books, function (index, book) {
       const card = $("<div>").addClass("book");
+      const num = index + 1;
 
       const container = $("<div>").addClass("book-container").appendTo(card);
 
-      $("<p>").addClass("meeting").html("<span class='label'>meeting #1 ~  </span>" + book.meeting).appendTo(container);
+      $("<p>").addClass("meeting").html(`<span class='label'>meeting #${num} ~  </span>` + book.meeting).appendTo(container);
       $("<p>").addClass("title").html("<span class='label'>title ~  </span>" + book.title).appendTo(container);
       $("<p>").addClass("author").html("<span class='label'>by ~  </span>" + book.author).appendTo(container);
 
